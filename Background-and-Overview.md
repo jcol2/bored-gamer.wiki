@@ -1,0 +1,1 @@
+Bored Gamer is an application to help indecisive board gamers choose a game to play based on preference inputs. Games can then be rated and saved to user's profile. 
