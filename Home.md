@@ -1,6 +1,6 @@
 Welcome to the bored-gamer wiki!
 
-Link for Bored Game Here
+Link for Bored Gamer Here
 
 * [Background and Overview](https://github.com/slimjim49j/bored-gamer/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/slimjim49j/bored-gamer/wiki/Functionality-and-MVP)
