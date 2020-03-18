@@ -12,6 +12,8 @@
 
 ### 6. Search for Games
 
+### 7. Production README
+
 ## Bonus Features
 
-### 7. Recommendation System Based on Previous Game Ratings
+### 8. Recommendation System Based on Previous Game Ratings
